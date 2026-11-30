@@ -320,6 +320,7 @@ mygo 作者 [egoist](https://github.com/egoist) 本人用自家框架写的应�
 - [Wade11s/GridPlayer](https://github.com/Wade11s/GridPlayer) — 用 Go + MyGo 重写的视频网格播放器。⭐ 1 · 未声明 · 无 release
 - [xptea/curb](https://github.com/xptea/curb) — 极简原生视频/音频下载器，粘贴链接选质量即可。⭐ 1 · MIT · Release v0.1.8（2026-10-17）
 - [XueJie1/godrome](https://github.com/XueJie1/godrome) — Navidrome/Subsonic 原生桌面音乐播放器（进程内 libmpv）（已归档）。⭐ 1 · MIT · 无 release
+- [zcyoung2000/MyGuo](https://github.com/zcyoung2000/MyGuo) — 红果短剧桌面客户端：推荐、搜索、选集播放、弹幕评论与本地收藏历史，纯 Go + MyGo 原生 UI、无 WebView，macOS/Windows。⭐ 1 · 未声明 · Release v0.1.20（2026-11-29）
 - [kindred-7/openDL](https://github.com/kindred-7/openDL) — 基于 MyGo 的开源下载器。⭐ 0 · MIT · Release 0.1.26（2026-11-18）
 
 ## 生产力 · 菜单栏
