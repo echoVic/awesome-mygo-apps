@@ -529,6 +529,7 @@ mygo 作者 [egoist](https://github.com/egoist) 本人用自家框架写的应�
 - [OldPanda/bamboo](https://github.com/OldPanda/bamboo) — 本地或云端 Parquet 文件的浏览与查询。⭐ 1 · MIT · Release v0.2.3（2026-11-19）
 - [rayorole/orole-os-desktop](https://github.com/rayorole/orole-os-desktop) — Orole OS：Windows 原生的个人操作环境（MyGo + Go daemon + React）。⭐ 1 · MIT · Release desktop-v0.4.4-dev（2026-10-21）
 - [renyijiu/lan-share](https://github.com/renyijiu/lan-share) — 跨平台只读 SMB 桌面服务器。⭐ 1 · MIT · Release v0.1.0（2026-10-26）
+- [sao-coding/dcexport](https://github.com/sao-coding/dcexport) — 将 Discord 频道与私信导出为 Dixi 可导入的 JSON，支持增量同步，免安装桌面版加 CLI。⭐ 1 · AGPL-3.0 · Release v1.0.0（2026-12-27）
 - [scialpicoody/linkdeck](https://github.com/scialpicoody/linkdeck) — 桌面串口/TCP 工作台：抓帧、发数据、自动化设备协议。⭐ 1 · 未声明 · 无 release
 - [starriv/cloudshuttle](https://github.com/starriv/cloudshuttle) — 本机、NAS 与云存储之间的安全同步。⭐ 1 · MIT · Release v1.7.0（2026-11-09）
 - [tbdsux/courrier](https://github.com/tbdsux/courrier) — 简洁的邮件客户端。⭐ 1 · MIT · Release v0.5.1（2026-11-14）
