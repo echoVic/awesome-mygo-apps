@@ -434,6 +434,7 @@ mygo 作者 [egoist](https://github.com/egoist) 本人用自家框架写的应�
 - [ELY-Open-Source/8bitMyGoUI](https://github.com/ELY-Open-Source/8bitMyGoUI) — 16-bit 像素风组件集（含 wasm 浏览器演示）。⭐ 17 · MIT · 无 release
 - [yldm-tech/nodra](https://github.com/yldm-tech/nodra) — Go 桌面应用的并发安全响应式状态库。⭐ 9 · MIT · Release v1.6.0（2026-11-14）
 - [yldm-tech/mygo-breeze-ui](https://github.com/yldm-tech/mygo-breeze-ui) — Tailwind 风格设计系统：原生组件 + CLI + MCP。⭐ 7 · MIT · Release v0.22.4（2026-11-08）
+- [sao-coding/mygoflow](https://github.com/sao-coding/mygoflow) — MyGo 原生 UI 的节点编辑器库（类 React Flow）：可平移缩放画布、节点内嵌任意控件、贝塞尔连线、撤销重做与小地图。⭐ 6 · MIT · Release v0.2.1（2026-12-11）
 - [baranwang/mygo-three](https://github.com/baranwang/mygo-three) — 把 three.js 的概念带进 MyGo 原生 UI 的实验库。⭐ 3 · MIT · 无 release
 - [firede/mygo-platinum](https://github.com/firede/mygo-platinum) — 90 年代 Platinum 风格控件 + gallery。⭐ 3 · MIT · Release v0.2.2（2026-10-28）
 - [josexy/nuxt-ui-go](https://github.com/josexy/nuxt-ui-go) — 受 Nuxt UI v4 启发的原生 Go 组件库（主题、表单、图表）。⭐ 3 · MIT · Release v0.1.1（2026-11-17）
