@@ -356,6 +356,7 @@ mygo 作者 [egoist](https://github.com/egoist) 本人用自家框架写的应�
 - [sorrycc/Shun](https://github.com/sorrycc/Shun) — macOS 全局热键切换应用的菜单栏工具（Thor 风格）。⭐ 1 · 未声明 · Release v1.3.0（2026-10-30）
 - [viewhang/GoPaste](https://github.com/viewhang/GoPaste) — macOS/Windows 原生剪贴板管理器。⭐ 1 · MIT · Release v0.2.3（2026-11-20）
 - [zyition/voke](https://github.com/zyition/voke) — Windows 启动器。⭐ 1 · MIT · Release v0.9.0（2026-11-16）
+- [rmay1er/tinyasr-desktop](https://github.com/rmay1er/tinyasr-desktop) — 菜单栏离线语音听写：按住按键说话，文字直接输入到当前应用，基于 TinyASR 模型。⭐ 2 · GPL-3.0 · Release v0.3.3
 
 ## 系统 · 监控
 
