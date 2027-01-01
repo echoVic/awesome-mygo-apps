@@ -111,6 +111,7 @@ mygo 作者 [egoist](https://github.com/egoist) 本人用自家框架写的应�
 - [minifish-org/pith-desk](https://github.com/minifish-org/pith-desk) — 由 Pith 驱动的本地桌面 agent（工作区工具、MCP 连接）。⭐ 1 · AGPL-3.0 · Release v0.1.0-rc.48（2026-10-25）
 - [onyx-dot-app/Capy](https://github.com/onyx-dot-app/Capy) — 在 Mac 上体验 Zoom AI Services 的官方演示应用。⭐ 1 · MIT · 无 release
 - [oskarrough/ade](https://github.com/oskarrough/ade) — 与 agent 协作的桌面程序：bots、持久线程与工作流。⭐ 1 · 未声明 · Release desktop-v0.1.8（2026-11-23）
+- [sao-coding/dixi](https://github.com/sao-coding/dixi) — 从自己的聊天记录（Instagram、Messenger、Discord、LINE 导出）在本机分析说话习惯，生成 SKILL.md 语音文件，打造像你一样说话的 AI（Windows/Linux）。⭐ 1 · AGPL-3.0 · Release v0.1.1
 - [spachava753/mu](https://github.com/spachava753/mu) — ACP 协议的编码 agent 原生桌面客户端。⭐ 1 · MIT · Release v0.1.1（2026-11-06）
 - [wxxb789/passquest](https://github.com/wxxb789/passquest) — 本地优先的 AI 备考教练（自适应练习 + BYOK 家教）。⭐ 1 · MIT · Release v0.15.0（2026-11-20）
 - [xleotranx/wada_desktop_go](https://github.com/xleotranx/wada_desktop_go) — 原生 Go 桌面 AI 聊天/编程应用，可复用插件架构。⭐ 1 · MIT · 无 release
